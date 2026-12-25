@@ -9,7 +9,7 @@ const experiences = [
     subtitle: 'Every weekend, rain or shine',
     desc: 'Hit the streets with the crew. No pace requirements, just pure energy and good vibes.',
     icon: Footprints,
-    rotate: '-rotate-90 scale-[1.8] translate-y-8',
+    position: 'object-[center_30%]',
     image: '/pictures/ANF03303.webp',
   },
   {
@@ -24,7 +24,7 @@ const experiences = [
     subtitle: 'Fuel the conversation',
     desc: 'Every run ends at the best local spots. Coffee is the glue that holds this community together.',
     icon: Coffee,
-    rotate: '-rotate-90 scale-[1.8] translate-y-8',
+    position: 'object-[center_30%]',
     image: '/pictures/ANF03334.webp',
   },
   {
@@ -69,13 +69,13 @@ export default function RunExperience() {
               transition={{ duration: 0.6, delay: 0.2 + i * 0.15 }}
               className="min-w-[85vw] sm:min-w-[380px] md:min-w-0 snap-center group cursor-hover w-full flex-shrink-0 md:flex-shrink"
             >
-              <div className="glass font-syne font-extrabold tracking-tight uppercase group-hover:text-gradient transition-all duration-300 h-full rounded-2xl overflow-hidden hover:border-riot-red/30">
+              <div className="glass transition-all duration-300 h-full rounded-2xl overflow-hidden hover:border-riot-red/30">
                 {/* Image */}
                 <div className="relative h-56 overflow-hidden">
                   <img
                     src={exp.image}
                     alt={exp.title}
-                    className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 ${exp.rotate || ''}`}
+                    className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 ${exp.position || ''}`}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-riot-black via-transparent to-transparent" />
                   <div className="absolute top-4 left-4 text-white glass p-2 rounded-xl">
@@ -88,7 +88,7 @@ export default function RunExperience() {
                   <p className="text-riot-red text-xs tracking-[0.2em] uppercase mb-2 font-semibold">
                     {exp.subtitle}
                   </p>
-                  <h3 className="font-syne font-extrabold tracking-tight uppercase">
+                  <h3 className="font-syne text-xl font-extrabold tracking-tight uppercase mb-3">
                     {exp.title}
                   </h3>
                   <p className="text-riot-light-gray text-sm leading-relaxed">

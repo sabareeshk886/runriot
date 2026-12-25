@@ -2,11 +2,11 @@ import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 
 const images = [
-  { src: '/pictures-new/img1.jpg' },
-  { src: '/pictures-new/img2.jpg' },
-  { src: '/pictures-new/img3.jpg' },
-  { src: '/pictures-new/img4.jpg' },
-  { src: '/pictures-new/img5.jpg' },
+  { src: '/pictures-new/img1.webp' },
+  { src: '/pictures-new/img2.webp' },
+  { src: '/pictures-new/img3.webp' },
+  { src: '/pictures-new/img4.webp' },
+  { src: '/pictures-new/img5.webp' },
 ];
 
 export default function Gallery() {
@@ -34,7 +34,7 @@ export default function Gallery() {
         </motion.div>
 
         {/* Masonry-style layout to prevent cropping */}
-        <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+        <div className="columns-1 sm:columns-2 lg:columns-3 gap-4">
           {images.map((img, i) => (
             <motion.div
               key={i}
@@ -46,6 +46,7 @@ export default function Gallery() {
               <img
                 src={img.src}
                 alt={`Gallery ${i + 1}`}
+                loading="lazy"
                 className="w-full h-auto transition-transform duration-700 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-riot-black/0 group-hover:bg-riot-black/50 transition-all duration-500" />
@@ -57,7 +58,6 @@ export default function Gallery() {
                     <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                     </svg>
-                    <span className="text-white text-sm font-semibold">❤️</span>
                   </div>
                 </div>
               </div>

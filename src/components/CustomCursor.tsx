@@ -44,8 +44,8 @@ export default function CustomCursor() {
     };
   }, [isVisible]);
 
-  // Don't render on touch devices
-  if (typeof window !== 'undefined' && 'ontouchstart' in window) return null;
+  // Only for mouse/trackpad, matching the CSS that hides the native cursor
+  if (!window.matchMedia('(pointer: fine)').matches) return null;
 
   return (
     <AnimatePresence>

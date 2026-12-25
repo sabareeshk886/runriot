@@ -11,22 +11,17 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="hero" className="relative h-screen w-full overflow-hidden flex items-center justify-center">
-      {/* Video background */}
+    <section id="hero" className="relative min-h-screen w-full py-32 overflow-hidden flex items-center justify-center">
+      {/* Photo background */}
       <div
         className="absolute inset-0 z-0"
         style={{ transform: `translateY(${offsetY * 0.3}px)` }}
       >
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
+        <img
+          src="/pictures-new/img5.webp"
+          alt=""
           className="w-full h-full object-cover scale-110"
-          poster=""
-        >
-          <source src="https://cdn.coverr.co/videos/coverr-runners-in-the-city-1080p/1080p.mp4" type="video/mp4" />
-        </video>
+        />
 
         {/* Overlays */}
         <div className="absolute inset-0 bg-gradient-to-b from-riot-black/80 via-riot-black/50 to-riot-black" />
@@ -80,7 +75,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2, duration: 1 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        className="absolute bottom-6 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-2"
       >
         <span className="text-riot-light-gray text-xs tracking-[0.3em] uppercase">Scroll</span>
         <motion.div

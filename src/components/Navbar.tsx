@@ -72,6 +72,8 @@ export default function Navbar() {
           <button
             onClick={() => setIsMobileOpen(!isMobileOpen)}
             className="md:hidden flex flex-col gap-1.5 p-2"
+            aria-label="Toggle menu"
+            aria-expanded={isMobileOpen}
           >
             <motion.span
               animate={isMobileOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }}

@@ -42,7 +42,10 @@ export default function CTA() {
         })
       });
 
-      if (response.ok) {
+      // FormSubmit can answer 200 with success: "false"
+      const result = await response.json();
+
+      if (response.ok && String(result.success) === 'true') {
         setStatus('success');
         setFormData({ name: '', gender: '', countryCode: '+971', contact: '', nationality: '', email: '' });
         
@@ -85,7 +88,7 @@ export default function CTA() {
           </p>
 
           <form 
-            className="flex flex-col gap-6 w-full max-w-md mx-auto text-left"
+            className="flex flex-col gap-6 w-full max-w-lg mx-auto text-left [color-scheme:dark]"
             onSubmit={handleSubmit}
           >
             <div className="flex flex-col sm:flex-row gap-6">
@@ -103,7 +106,7 @@ export default function CTA() {
                 name="gender"
                 value={formData.gender}
                 onChange={handleChange}
-                className="px-6 py-[16px] bg-riot-black/50 border border-riot-white/10 rounded-xl text-riot-light-gray focus:outline-none focus:border-riot-red transition-colors text-sm glass appearance-none min-w-[120px] cursor-pointer"
+                className="px-6 py-[16px] bg-riot-black/50 border border-riot-white/10 rounded-xl text-riot-light-gray focus:outline-none focus:border-riot-red transition-colors text-sm glass min-w-[120px] cursor-pointer"
                 required
                 disabled={status !== 'idle'}
               >

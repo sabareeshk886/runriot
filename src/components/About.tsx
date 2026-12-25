@@ -55,7 +55,7 @@ export default function About() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ duration: 0.5, delay: 0.5 + i * 0.15 }}
-                  className="glass rounded-xl px-4 py-8 sm:px-6 sm:pt-16 sm:pb-14 text-center hover:border-riot-red/30 transition-all duration-300 flex flex-col items-center justify-center gap-2 sm:gap-3"
+                  className="glass rounded-xl px-2 py-8 text-center hover:border-riot-red/30 transition-all duration-300 flex flex-col items-center justify-center gap-2 sm:gap-3"
                 >
                   <div className="text-riot-red flex justify-center">
                     <v.icon size={36} strokeWidth={1.5} />
@@ -91,7 +91,7 @@ export default function About() {
               className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 z-20 glass-strong rounded-xl p-4 md:p-5"
             >
               <p className="font-syne text-2xl md:text-3xl font-extrabold text-gradient">UAE BASED</p>
-              <p className="text-riot-light-gray text-[10px] sm:text-xs tracking-wider">EST. 2026</p>
+              <p className="text-riot-white/80 text-[10px] sm:text-xs tracking-wider">EST. 2026</p>
             </motion.div>
           </motion.div>
         </div>
