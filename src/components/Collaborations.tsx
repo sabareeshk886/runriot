@@ -1,11 +1,10 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { INSTAGRAM } from '../links';
 const brands = [
   { name: 'Cadence', link: 'https://usecadence.com/', textLogo: 'CADENCE', fontClass: 'font-inter font-black tracking-tight text-3xl' },
   { name: 'Musashi', link: 'https://musashi.com/', textLogo: 'MUSASHI', fontClass: 'font-archivo text-4xl tracking-widest' },
-  { name: 'Mara Lounge', link: `${INSTAGRAM}p/Dg8H_SGjVyx/`, textLogo: 'MARA LOUNGE', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
-  { name: 'SALT', link: undefined, textLogo: 'SALT', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'Mara Lounge', link: 'https://www.instagram.com/mara.lounge/', textLogo: 'MARA LOUNGE', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'SALT', link: 'https://www.instagram.com/risewithsalt/', textLogo: 'SALT', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
   { name: 'Speedo', link: undefined, textLogo: 'SPEEDO', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
   { name: 'Wingstop', link: undefined, textLogo: 'WINGSTOP', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
   { name: '1Shot', link: 'https://www.instagram.com/1shotuae/', textLogo: '1SHOT', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
