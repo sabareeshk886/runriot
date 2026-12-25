@@ -1,8 +1,16 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
+import { INSTAGRAM } from '../links';
 const brands = [
   { name: 'Cadence', link: 'https://usecadence.com/', textLogo: 'CADENCE', fontClass: 'font-inter font-black tracking-tight text-3xl' },
   { name: 'Musashi', link: 'https://musashi.com/', textLogo: 'MUSASHI', fontClass: 'font-archivo text-4xl tracking-widest' },
+  { name: 'Mara Lounge', link: `${INSTAGRAM}p/Dg8H_SGjVyx/`, textLogo: 'MARA LOUNGE', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'SALT', link: undefined, textLogo: 'SALT', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'Speedo', link: undefined, textLogo: 'SPEEDO', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'Wingstop', link: undefined, textLogo: 'WINGSTOP', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: '1Shot', link: 'https://www.instagram.com/1shotuae/', textLogo: '1SHOT', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'Clubhouse25', link: 'https://www.instagram.com/clubhouse25dxb/', textLogo: 'CLUBHOUSE25', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
+  { name: 'Graft', link: 'https://www.instagram.com/graft.dxb/', textLogo: 'GRAFT', fontClass: 'font-archivo text-2xl tracking-wider text-center' },
 ];
 
 export default function Collaborations() {
@@ -32,7 +40,7 @@ export default function Collaborations() {
 
         <div className="w-full h-16 md:h-24"></div>
         {/* Brand logos flex container */}
-        <div className="flex flex-col md:flex-row justify-center items-center gap-6 mb-16 w-full max-w-4xl mx-auto">
+        <div className="flex flex-col md:flex-row md:flex-wrap justify-center items-center gap-6 mb-16 w-full max-w-6xl mx-auto">
           {brands.map((brand, i) => (
             <motion.a
               href={brand.link}
@@ -42,7 +50,7 @@ export default function Collaborations() {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.3 + i * 0.1 }}
-              className="glass rounded-2xl flex items-center justify-center hover:border-riot-red/30 transition-all duration-500 group cursor-hover w-full md:w-80 h-40 md:h-48"
+              className="glass rounded-2xl flex items-center justify-center hover:border-riot-red/30 transition-all duration-500 group cursor-hover w-full md:w-64 h-32 md:h-40"
             >
               <div className="flex items-center justify-center p-2 group-hover:scale-110 transition-transform duration-500">
                 <span className={`${brand.fontClass} text-riot-light-gray group-hover:text-riot-white transition-colors duration-500`}>

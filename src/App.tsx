@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import CommunityImpact from './components/CommunityImpact'
+import Events from './components/Events'
 import RunExperience from './components/RunExperience'
 import Collaborations from './components/Collaborations'
 import BrandOffer from './components/BrandOffer'
@@ -30,6 +31,7 @@ function App() {
         <Hero />
         <About />
         <CommunityImpact />
+        <Events />
         <RunExperience />
         <Collaborations />
         <BrandOffer />

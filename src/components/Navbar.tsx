@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 const navItems = [
   { label: 'About', href: '#about' },
   { label: 'Community', href: '#community' },
+  { label: 'Events', href: '#events' },
   { label: 'Experience', href: '#experience' },
   { label: 'Partners', href: '#collaborations' },
   { label: 'Gallery', href: '#gallery' },
@@ -38,18 +39,12 @@ export default function Navbar() {
       >
         <div className="w-full max-w-[1400px] mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3 group">
-            <div className="flex flex-col items-center justify-center bg-riot-black border-2 border-riot-white rounded-full w-12 h-12 shrink-0 group-hover:border-riot-red transition-colors duration-300">
-              <span className="font-archivo text-[9px] leading-none mb-0.5 text-riot-white">RUN</span>
-              <span className="font-archivo text-[9px] leading-none text-riot-white">RIOT</span>
-            </div>
-            <span className="font-syne text-xl font-extrabold tracking-tight text-white hidden sm:block uppercase">
-              RUN RIOT
-            </span>
+          <a href="#" className="shrink-0">
+            <img src="/logo.png" alt="RunRiot" className="h-8 sm:h-10 w-auto" />
           </a>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-8">
             {navItems.map((item) => (
               <a
                 key={item.label}
@@ -71,7 +66,7 @@ export default function Navbar() {
           {/* Mobile hamburger */}
           <button
             onClick={() => setIsMobileOpen(!isMobileOpen)}
-            className="md:hidden flex flex-col gap-1.5 p-2"
+            className="lg:hidden flex flex-col gap-1.5 p-2"
             aria-label="Toggle menu"
             aria-expanded={isMobileOpen}
           >
@@ -94,7 +89,7 @@ export default function Navbar() {
         <motion.div
           initial={false}
           animate={isMobileOpen ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }}
-          className="md:hidden overflow-hidden glass-strong"
+          className="lg:hidden overflow-hidden glass-strong"
         >
           <div className="flex flex-col items-center gap-8 py-10">
             {navItems.map((item) => (
